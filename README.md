@@ -1,3 +1,3 @@
 # programming-demo
 Sample note.
-Author- Chandan Naik
+Author- Chandan Naik(IT Programmer)
